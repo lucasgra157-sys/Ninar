@@ -1,0 +1,6 @@
+{
+  "name": "Cantiga de Ninar Mística",
+  "description": "Estúdio interativo de canção de ninar com animais místicos, cenários encantados e exportação direta em MP4.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
